@@ -1,0 +1,145 @@
+/* ================= BREADCRUMB ================= */
+.breadcrumb {
+  position: sticky;
+  margin-top: 5rem;
+  margin-left: 20px !important;
+  
+  
+   /* adjust if header height differs */
+  
+  width: 100%;
+
+
+  background: #a23737;
+  padding: 12px 40px;
+  font-size: 14px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+/* ================= PRODUCT PAGE ================= */
+.product-page {
+  display: flex;
+  gap: 40px;
+  padding-top: 10px !important;
+  padding-right: 0px;
+  margin-top: 0px; /* space for breadcrumb */
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: 6rem;
+}
+
+/* ================= LEFT SECTION ================= */
+.image-container-section {
+  display: grid;
+  grid-template-columns: 80px 450px;
+  grid-template-rows: 500px auto;
+  gap: 12px;
+}
+
+/* Thumbnails */
+.thumbnail-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.thumb-box {
+  width: 64px;
+  height: 64px;
+  border: 1px solid #ddd;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.thumb-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.thumb-box.active {
+  border: 2px solid #2874f0;
+}
+
+/* Main Image */
+.main-display-box {
+  border: 1px solid #eee;
+  position: relative;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.featured-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.main-display-box:hover .featured-img {
+  transform: scale(2.2);
+  transform-origin: var(--x, 50%) var(--y, 50%);
+}
+
+/* Wishlist */
+.wishlist-heart {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #fff;
+  border-radius: 50%;
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  color: red;
+}
+
+/* Buttons */
+.button-row {
+  grid-column: 2;
+  display: flex;
+  gap: 12px;
+}
+
+.btn-cart {
+  background: #ff9f00;
+  color: #fff;
+  border: none;
+  padding: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-buy {
+  background: #fb641b;
+  color: #fff;
+  border: none;
+  padding: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ================= RIGHT SECTION ================= */
+.details-info-section {
+  flex: 1;
+}
+
+.price-section {
+  margin: 16px 0;
+}
+
+.current-price {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.old-price {
+  margin-left: 10px;
+  text-decoration: line-through;
+  color: #888;
+}
+
+.discount-percent {
+  margin-left: 10px;
+  color: #388e3c;
+  font-weight: bold;
+}
